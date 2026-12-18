@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Frost dash 3d",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Frost dash",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "description": "3D endless forest runner game with swipe controls and wolf chase."
+}
