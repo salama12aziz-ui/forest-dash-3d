@@ -8,5 +8,12 @@
   "short_name": "Frost dash",
   "start_url": "/",
   "theme_color": "#ffffff",
-  "description": "3D endless forest runner game with swipe controls and wolf chase."
+  "description": "3D endless forest runner game with swipe controls and wolf chase,."
+  "icons": [
+    {
+      "src": "./1797610687266.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
